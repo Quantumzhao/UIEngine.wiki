@@ -68,7 +68,7 @@ public string Description { get; set; }
 
 It stores the information about the preview of this object node. 
 
-Preview is updated by the [`PreviewExpression`](#Preview Expression) delegate. 
+Preview is updated by the `PreviewExpression` delegate. 
 
 > Note: it is an abstract and protected property
 
