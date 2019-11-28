@@ -23,3 +23,4 @@ For example, Let's suppose there is a virtual software that organizes the databa
  This database organizing software should be able to view and probably modify all properties of all individuals. 
 
 There are plenty of ways to do this indeed, but none of them require little effort of the front end developers. In fact, since the best way of visualizing a collection is to use tables (data control components), while all table cells will need to be instantiated dynamically. 
+
