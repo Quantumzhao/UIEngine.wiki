@@ -105,12 +105,19 @@ For example, a simple data structure of the school's database is like this:
 }
 ```
 
-> Please be aware that this over simplified version is just for demonstration, while my UI Engine works best for visualizing databases far more complicated than this. 
+> Please be aware that this over simplified version is just for demonstration, while the UI Engine works best for visualizing databases far more complicated than this. 
 
 Any arbitrary property of an object, for example, student *Alice Alpha*'s *first* *midterm* of *Math* course, can be accessed via the following interaction: 
 
 [Picture]()
 
-> Please be aware that this is only one possible implementation of the interaction logic supported by the UI Engine. More information on this will be elaborated in other sections. 
+> Please be aware that this is only one possible implementation of the interaction logic supported by the UI Engine. 
+> 
+> More information on this will be elaborated in other sections. 
+
+As we can see, simple data access does not require any knowledge of coding: the procedure is quite intuitive. 
 
 ### Real Time Feed Back
+
+If we treat this interaction as programming (i.e. building up querries), users as programmers can never make syntax errors because users don't have the freedom of making syntax errors. 
+
