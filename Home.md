@@ -27,7 +27,7 @@ For example, Let's suppose there is a virtual software that manages the database
  As we can imagine, in order to implement the `Edit` functionality, developers need to write a seperate window component, and bind all visual components to certain properties of `Student` instances. 
 
  What if we also want to view and modify a specific score of a specific subject of a specific student? 
- 
+
  From a typical perspective, the developers need to write another window (or data view) for displaying the collection of scores of a student. 
 
  What if the domain model is even more complicated. For example, `Score` is an object which consists of the midterms and finals? It is obvious that the code of the user interface would become obscure very soon, even with good coding style and comments. 
@@ -39,20 +39,10 @@ There are plenty of ways to write both concise and readable code indeed, but non
 However, my UI Engine empowers a totally new design pattern that keeps the complexity of a user interface unchanged despite how complicated the domain model would be. 
 
 ## How?
-<!--
-Every visual control, in its very nature, is a representation of a object. 
 
-| Visual Control | Object Type |
-| --- | --- |
-| check box | `bool` |
-| radio button | `Enum` |
-| text box, text block, label ... | `string`, `int`, `double` |
-| slider | `int`, `double` |
--->
+In a nutshell, users build up a query to access objects in a domain model. 
 
-In a nutshell, users build up a querry to access objects in a domain model. 
-
-**However, the querry is quite different from *SQL*.**
+**However, the query is quite different from *SQL*.**
 
 There are 2 major differences: 
 
@@ -133,5 +123,5 @@ As we can see, simple data access does not require any knowledge of coding: the 
 
 ### Real Time Feed Back
 
-If we treat this interaction as programming (i.e. building up querries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
+If we treat this interaction as programming (i.e. building up queries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
 
