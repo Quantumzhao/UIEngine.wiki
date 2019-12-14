@@ -4,9 +4,9 @@
 
 It is designed to minimize the complexity and quantity of code of a modern user interface. 
 
-A user interface is defined to be a bridge connecting users and computers. Therefore, data binding becomes the most critical and most complicated component and procedure in designing and implementing a user interface. A great number of design patterns such as *MVC*, *MVVM* and *MVP* arise in order to visualize and provide a consistent and manageable way of organizing these binding relationships. 
+A user interface is defined to be a bridge connecting users and computers. The view, which is the most obvious component, provides functionalities for users to perform operations. Data bindings on the other hand, becomes the most crucial and most complicated component which serve the purpose of communicating with both view and domain model. A great number of design patterns such as *MVC*, *MVVM* and *MVP* arise in order to visualize and provide a consistent and manageable way of organizing these binding relationships. 
 
-However, even if the codes are well written, the complexity of a user interface increases dramatically as the domain model grows larger. 
+However, even if the codes are well written in a well organized design pattern, the complexity of a user interface could still increase dramatically as the domain model grows larger. 
 
 For example, Let's suppose there is a virtual software that manages the database of a school. 
 
@@ -22,17 +22,19 @@ For example, Let's suppose there is a virtual software that manages the database
 
 ![](TypicalUI.png)
 
- As we can imagine, in order to implement the `Edit` functionality, developers need to write a seperate window component, and bind all visual components to certain propertys of `Individual` instances. (Suppose `Individual` is a super class for `Teacher`, `Student`, etc.)
+*A simplified UI*
+
+ As we can imagine, in order to implement the `Edit` functionality, developers need to write a seperate window component, and bind all visual components to certain properties of `Student` instances. 
 
  What if we also want to view and modify a specific score of a specific subject of a specific student? 
  
- From a typical perspective, the developers need to write another window for displaying the collection of scores of a student. 
+ From a typical perspective, the developers need to write another window (or data view) for displaying the collection of scores of a student. 
 
  What if the domain model is even more complicated. For example, `Score` is an object which consists of the midterms and finals? It is obvious that the code of the user interface would become obscure very soon, even with good coding style and comments. 
 
  In addition, every time when there is a change to the data structure of any of these objects, the user interface needs to be updated simultaneously in order to illustrate the complete information to the users. 
 
-There are plenty of ways to write both concise and readable code indeed, but none of them require little effort of the user interface developers. In fact, since the best way of visualizing a collection is to use data control components (i.e. tables), while all table cells will need to be created dynamically, the implementation of interface hardly relies on mark up language (in the case of *MVVM* and *MVC*). 
+There are plenty of ways to write both concise and readable code indeed, but none of them require little effort of the UI developers. In fact, since the best way of visualizing a collection is to use data control components (i.e. tables), while all table cells are created dynamically, the implementation of interface can hardly rely on pure XAML or XML markup (in the case of *MVVM* in *WPF* and *MVC* in almost all other frameworks). 
 
 However, my UI Engine empowers a totally new design pattern that keeps the complexity of a user interface unchanged despite how complicated the domain model would be. 
 
@@ -121,6 +123,8 @@ Any arbitrary property of an object, for example, student *Alice*'s *first* *mid
 
 ![](demo1.gif)
 
+*Access and modify data*
+
 > Please be aware that this is only one possible implementation of the interaction logic supported by the UI Engine. 
 > 
 > More information on this will be elaborated in other sections. 
@@ -129,5 +133,5 @@ As we can see, simple data access does not require any knowledge of coding: the 
 
 ### Real Time Feed Back
 
-If we treat this interaction as programming (i.e. building up querries), users as programmers can never make syntax errors because users don't have the freedom of making syntax errors. 
+If we treat this interaction as programming (i.e. building up querries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
 
