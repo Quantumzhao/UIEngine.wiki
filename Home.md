@@ -22,10 +22,10 @@ For example, Let's suppose there is a virtual software that manages the database
 
 ![](TypicalUI.png)
 
- As we can imagine, developers need to write a seperate window component for the `Individual` typed objects (Suppose `Individual` is a super class for `Teacher`, `Student`, etc.) while all visual components binds to a certain property of the `Individual` instance. 
+ As we can imagine, in order to implement the `Edit` functionality, developers need to write a seperate window component, and bind all visual components to certain propertys of `Individual` instances. (Suppose `Individual` is a super class for `Teacher`, `Student`, etc.)
 
  What if we also want to view and modify a specific score of a specific subject of a specific student? 
-
+ 
  From a typical perspective, the developers need to write another window for displaying the collection of scores of a student. 
 
  What if the domain model is even more complicated. For example, `Score` is an object which consists of the midterms and finals? It is obvious that the code of the user interface would become obscure very soon, even with good coding style and comments. 
@@ -65,7 +65,7 @@ For example, a simple data structure of the school's database is like this:
     "Individuals": [
         // Students
         {
-            "Name": "Alice Alpha",
+            "Name": "Alice",
             "Age": 16,
             "Score": [
                 {
@@ -88,9 +88,19 @@ For example, a simple data structure of the school's database is like this:
                 }
             ]
         },
+        {
+            "Name": "Bob",
+            "MidTerm": [],
+            "Final": 90
+        },
+        {
+            "Name": "Charlie",
+            "MidTerm": [],
+            "Final": 90
+        },
         // Teachers
         {
-            "Name": "Bob Beta",
+            "Name": "David",
             "Age": 40,
             "TeachingCourses": [
                 {
@@ -107,9 +117,9 @@ For example, a simple data structure of the school's database is like this:
 
 > Please be aware that this over simplified version is just for demonstration, while the UI Engine works best for visualizing databases far more complicated than this. 
 
-Any arbitrary property of an object, for example, student *Alice Alpha*'s *first* *midterm* of *Math* course, can be accessed via the following interaction: 
+Any arbitrary property of an object, for example, student *Alice*'s *first* *midterm* *score* of *Math* course, can be accessed via the following interaction: 
 
-[Picture]()
+![](demo1.gif)
 
 > Please be aware that this is only one possible implementation of the interaction logic supported by the UI Engine. 
 > 
