@@ -20,7 +20,7 @@ For example, Let's suppose there is a virtual software that manages the database
 
  A typical UI would be like this: 
 
- [Picture]()
+![](TypicalUI.png)
 
  As we can imagine, developers need to write a seperate window component for the `Individual` typed objects (Suppose `Individual` is a super class for `Teacher`, `Student`, etc.) while all visual components binds to a certain property of the `Individual` instance. 
 
