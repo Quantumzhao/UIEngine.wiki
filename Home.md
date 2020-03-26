@@ -4,11 +4,11 @@
 
 It is designed to minimize the complexity and quantity of code of a modern user interface. 
 
-A user interface is defined to be a bridge connecting users and computers. The view, which is the most obvious component, provides functionalities for users to perform operations. Data bindings on the other hand, becomes the most crucial and most complicated component which serve the purpose of communicating with both view and domain model. A great number of design patterns such as *MVC*, *MVVM* and *MVP* arise in order to visualize and provide a consistent and manageable way of organizing these binding relationships. 
+A user interface is defined to be a bridge connecting users and computers. The view, which is the most obvious component, provides functionalities for users to perform operations. Data bindings, on the other hand, becomes the most crucial and most complicated component which serves the purpose of communicating with both view and domain model. A great number of design patterns such as *MVC*, *MVVM* and *MVP* arise in order to visualize and provide a consistent and manageable way of organizing these binding relationships. 
 
-However, even if the codes are well written in a well organized design pattern, the complexity of a user interface could still increase dramatically as the domain model grows larger. 
+However, even if the codes are well written in a well-organized design pattern, the complexity of a user interface could still increase dramatically as the domain model grows larger. 
 
-For example, Let's suppose there is a virtual software that manages the database of a school. 
+For example, Let's suppose there is a hypothetical software that manages the database of a school. 
 
 > Suppose there are three types of individuals in this school: **administrative faculties**,**teachers** and **students**. 
 >
@@ -24,7 +24,7 @@ For example, Let's suppose there is a virtual software that manages the database
 
 *A simplified UI*
 
- As we can imagine, in order to implement the `Edit` functionality, developers need to write a seperate window component, and bind all visual components to certain properties of `Student` instances. 
+ As we can imagine, in order to implement the `Edit` functionality, developers need to write a separate window component and bind all visual components to certain properties of `Student` instances. 
 
  What if we also want to view and modify a specific score of a specific subject of a specific student? 
  
@@ -34,13 +34,13 @@ For example, Let's suppose there is a virtual software that manages the database
 
  In addition, every time when there is a change to the data structure of any of these objects, the user interface needs to be updated simultaneously in order to illustrate the complete information to the users. 
 
-There are plenty of ways to write both concise and readable code indeed, but none of them require little effort of the UI developers. In fact, since the best way of visualizing a collection is to use data control components (i.e. tables), while all table cells are created dynamically, the implementation of interface can hardly rely on pure XAML or XML markup (in the case of *MVVM* in *WPF* and *MVC* in almost all other frameworks). 
+There are plenty of ways to write both concise and readable code indeed, but none of them require little effort from the UI developers. In fact, since the best way of visualizing a collection is to use data control components (i.e. tables), while all table cells are created dynamically, the implementation of the interface can hardly rely on bare XAML or XML markup (in the case of *MVVM* in *WPF* and *MVC* in almost any other frameworks). 
 
-However, my UI Engine empowers a totally new design pattern that keeps the complexity of a user interface unchanged despite how complicated the domain model would be. 
+However, my UI Engine empowers a totally new design pattern, which is a derivation of *OOUI*, that keeps the complexity of a user interface unchanged despite how complicated the domain model would be. 
 
 ## How?
 <!--
-Every visual control, in its very nature, is a representation of a object. 
+Every visual control, in its very nature, is a representation of an object. 
 
 | Visual Control | Object Type |
 | --- | --- |
@@ -50,9 +50,9 @@ Every visual control, in its very nature, is a representation of a object.
 | slider | `int`, `double` |
 -->
 
-In a nutshell, users build up a querry to access objects in a domain model. 
+In a nutshell, users build up a query to access objects in a domain model. 
 
-**However, the querry is quite different from *SQL*.**
+**However, the query is quite different from *SQL*.**
 
 There are 2 major differences: 
 
@@ -60,7 +60,7 @@ There are 2 major differences:
 
 Users don't need to know coding, they can just access the data by mouse click. 
 
-For example, a simple data structure of the school's database is like this: 
+For example, a simple data structure of the school's database can be like this: 
 
 ```Javascript
 {
@@ -117,7 +117,7 @@ For example, a simple data structure of the school's database is like this:
 }
 ```
 
-> Please be aware that this over simplified version is just for demonstration, while the UI Engine works best for visualizing databases far more complicated than this. 
+> Please be aware that this oversimplified version is just for demonstration, while the UI Engine works best for visualizing databases far more complicated than this. 
 
 Any arbitrary property of an object, for example, student *Alice*'s *first* *midterm* *score* of *Math* course, can be accessed via the following interaction: 
 
@@ -131,7 +131,7 @@ Any arbitrary property of an object, for example, student *Alice*'s *first* *mid
 
 As we can see, simple data access does not require any knowledge of coding: the procedure is quite intuitive. 
 
-### Real Time Feed Back
+### Real-Time Feed Back
 
 If we treat this interaction as programming (i.e. building up querries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
 
