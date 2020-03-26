@@ -56,7 +56,7 @@ In a nutshell, users build up a query to access objects in a domain model.
 
 There are 2 major differences: 
 
-### User Friendly Syntax
+### User Friendly "Syntax"
 
 Users don't need to know coding, they can just access the data by mouse click. 
 
@@ -135,3 +135,8 @@ As we can see, simple data access does not require any knowledge of coding: the 
 
 If we treat this interaction as programming (i.e. building up queries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
 
+## For UI Developers
+
+All they need to do is simply write customized user controls that binds to the *UI Engine*, instead of domain models. *UI Engine* will manage the references, sources and targets of these data bindings, As long as the *UI Engine* is activated, it will communicate with the view via event calls, and instantiate these customized user controls dynamically. 
+
+In other words, the total amount of code that a UI developer needs to write remains reasonably constant even when the domain model grows considerably large. 
