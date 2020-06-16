@@ -39,16 +39,6 @@ There are plenty of ways to write both concise and readable code indeed, but non
 However, my UI Engine empowers a totally new design pattern, which is a derivation of *OOUI*, that keeps the complexity of a user interface unchanged despite how complicated the domain model would be. 
 
 ## How?
-<!--
-Every visual control, in its very nature, is a representation of an object. 
-
-| Visual Control | Object Type |
-| --- | --- |
-| check box | `bool` |
-| radio button | `Enum` |
-| text box, text block, label ... | `string`, `int`, `double` |
-| slider | `int`, `double` |
--->
 
 In a nutshell, users build up a query to access objects in a domain model. 
 
@@ -133,10 +123,29 @@ As we can see, simple data access does not require any knowledge of coding: the 
 
 ### Real-Time Feed Back
 
-If we treat this interaction as programming (i.e. building up queries), users as programmers can never make syntax errors due to the nature of this interactive logic. 
+If we treat this interaction as programming (i.e. building up queries), users as programmers can never make syntax errors due to the nature of this interactive logic. They have to enter valid entries in order to navigate to next property. 
+
+## Why this design pattern works?
+
+The essence of this design pattern (a modified *OOUI*) is that every visual control is **automatically** generated (by *UI Engine*) directly from domain model. 
+
+There are numerous types and styles of visual controls, however, in their very nature, they are representations of objects with explicitly specified types. 
+
+Here are some examples:
+
+| Visual Control                  | Object Type               |
+| ------------------------------- | ------------------------- |
+| check box                       | `bool`                    |
+| radio button                    | `Enum`                    |
+| text box, text block, label ... | `string`, `int`, `double` |
+| slider                          | `int`, `double`           |
+| ...                             | ...                       |
+
+This correspondence can be opaque for some more complicated controls such as interactive graphs, but as long as there is way to implement them with traditional design pattern, they are doable using *UI Engine* (and the code complexity should remain relatively the same). 
 
 ## For UI Developers
 
 All they need to do is simply write customized user controls that binds to the *UI Engine*, instead of domain models. *UI Engine* will manage the references, sources and targets of these data bindings, As long as the *UI Engine* is activated, it will communicate with the view via event calls, and instantiate these customized user controls dynamically. 
 
 In other words, the total amount of code that a UI developer needs to write remains reasonably constant even when the domain model grows considerably large. 
+
